@@ -1,0 +1,2992 @@
+{
+  "dataset": {
+    "source_url": "https://huggingface.co/datasets/Divyaamith/Kaggle-Resume/resolve/main/Resume.csv",
+    "raw_rows": 2484,
+    "raw_columns": 4,
+    "raw_column_names": [
+      "ID",
+      "Resume_str",
+      "Resume_html",
+      "Category"
+    ],
+    "raw_missing_values": {
+      "ID": 0,
+      "Resume_str": 0,
+      "Resume_html": 0,
+      "Category": 0
+    },
+    "empty_resume_str_dropped": 1,
+    "dropped_categories_under_30": {
+      "BPO": 22
+    },
+    "raw_all_24_category_counts": {
+      "INFORMATION-TECHNOLOGY": 120,
+      "BUSINESS-DEVELOPMENT": 120,
+      "ADVOCATE": 118,
+      "CHEF": 118,
+      "ENGINEERING": 118,
+      "ACCOUNTANT": 118,
+      "FINANCE": 118,
+      "FITNESS": 117,
+      "AVIATION": 117,
+      "SALES": 116,
+      "BANKING": 115,
+      "HEALTHCARE": 115,
+      "CONSULTANT": 115,
+      "CONSTRUCTION": 112,
+      "PUBLIC-RELATIONS": 111,
+      "HR": 110,
+      "DESIGNER": 107,
+      "ARTS": 103,
+      "TEACHER": 102,
+      "APPAREL": 97,
+      "DIGITAL-MEDIA": 96,
+      "AGRICULTURE": 63,
+      "AUTOMOBILE": 36,
+      "BPO": 22
+    },
+    "final_rows": 2461,
+    "final_categories_count": 23,
+    "final_category_counts": {
+      "INFORMATION-TECHNOLOGY": 120,
+      "BUSINESS-DEVELOPMENT": 119,
+      "ADVOCATE": 118,
+      "ENGINEERING": 118,
+      "ACCOUNTANT": 118,
+      "FINANCE": 118,
+      "CHEF": 118,
+      "FITNESS": 117,
+      "AVIATION": 117,
+      "SALES": 116,
+      "HEALTHCARE": 115,
+      "BANKING": 115,
+      "CONSULTANT": 115,
+      "CONSTRUCTION": 112,
+      "PUBLIC-RELATIONS": 111,
+      "HR": 110,
+      "DESIGNER": 107,
+      "ARTS": 103,
+      "TEACHER": 102,
+      "APPAREL": 97,
+      "DIGITAL-MEDIA": 96,
+      "AGRICULTURE": 63,
+      "AUTOMOBILE": 36
+    },
+    "pii_rows_detected_before_stripping": {
+      "emails": 19,
+      "phones": 81,
+      "urls": 98
+    },
+    "skills_heading_count": 2385,
+    "skills_heading_pct": 96.91,
+    "raw_word_length_stats": {
+      "min": 0,
+      "median": 757.0,
+      "mean": 811.33,
+      "max": 5190
+    },
+    "cleaned_token_length_stats": {
+      "min": 83,
+      "median": 575.0,
+      "mean": 614.29,
+      "max": 3620
+    },
+    "top_20_words_after_stopwords": [
+      {
+        "word": "state",
+        "count": 16051
+      },
+      {
+        "word": "company",
+        "count": 15081
+      },
+      {
+        "word": "city",
+        "count": 14960
+      },
+      {
+        "word": "management",
+        "count": 11966
+      },
+      {
+        "word": "name",
+        "count": 11623
+      },
+      {
+        "word": "sales",
+        "count": 8192
+      },
+      {
+        "word": "customer",
+        "count": 7838
+      },
+      {
+        "word": "business",
+        "count": 7758
+      },
+      {
+        "word": "skills",
+        "count": 7665
+      },
+      {
+        "word": "new",
+        "count": 6336
+      },
+      {
+        "word": "service",
+        "count": 6138
+      },
+      {
+        "word": "team",
+        "count": 5945
+      },
+      {
+        "word": "development",
+        "count": 5683
+      },
+      {
+        "word": "training",
+        "count": 5572
+      },
+      {
+        "word": "experience",
+        "count": 5570
+      },
+      {
+        "word": "project",
+        "count": 5320
+      },
+      {
+        "word": "work",
+        "count": 4766
+      },
+      {
+        "word": "manager",
+        "count": 4480
+      },
+      {
+        "word": "marketing",
+        "count": 4461
+      },
+      {
+        "word": "information",
+        "count": 4459
+      }
+    ],
+    "processed_csv_bytes": 12403646,
+    "processed_csv_mb": 11.83
+  },
+  "signal_gate": {
+    "test_accuracy": 0.6541,
+    "test_macro_f1": 0.6156,
+    "passed_0_40_gate": true
+  },
+  "splits": {
+    "train": {
+      "rows": 1722,
+      "by_category": {
+        "INFORMATION-TECHNOLOGY": 84,
+        "ENGINEERING": 83,
+        "FINANCE": 83,
+        "ADVOCATE": 83,
+        "CHEF": 83,
+        "ACCOUNTANT": 83,
+        "BUSINESS-DEVELOPMENT": 83,
+        "AVIATION": 82,
+        "FITNESS": 82,
+        "SALES": 81,
+        "CONSULTANT": 80,
+        "HEALTHCARE": 80,
+        "BANKING": 80,
+        "CONSTRUCTION": 78,
+        "PUBLIC-RELATIONS": 78,
+        "HR": 77,
+        "DESIGNER": 75,
+        "ARTS": 72,
+        "TEACHER": 71,
+        "APPAREL": 68,
+        "DIGITAL-MEDIA": 67,
+        "AGRICULTURE": 44,
+        "AUTOMOBILE": 25
+      }
+    },
+    "validation": {
+      "rows": 369,
+      "by_category": {
+        "INFORMATION-TECHNOLOGY": 18,
+        "BANKING": 18,
+        "BUSINESS-DEVELOPMENT": 18,
+        "ADVOCATE": 17,
+        "HR": 17,
+        "CONSULTANT": 17,
+        "ACCOUNTANT": 17,
+        "FINANCE": 17,
+        "PUBLIC-RELATIONS": 17,
+        "ENGINEERING": 17,
+        "HEALTHCARE": 17,
+        "AVIATION": 17,
+        "CHEF": 17,
+        "CONSTRUCTION": 17,
+        "FITNESS": 17,
+        "SALES": 17,
+        "ARTS": 16,
+        "DESIGNER": 16,
+        "TEACHER": 16,
+        "APPAREL": 15,
+        "DIGITAL-MEDIA": 15,
+        "AGRICULTURE": 10,
+        "AUTOMOBILE": 6
+      }
+    },
+    "test": {
+      "rows": 370,
+      "by_category": {
+        "FINANCE": 18,
+        "AVIATION": 18,
+        "HEALTHCARE": 18,
+        "CHEF": 18,
+        "INFORMATION-TECHNOLOGY": 18,
+        "SALES": 18,
+        "ADVOCATE": 18,
+        "ENGINEERING": 18,
+        "BUSINESS-DEVELOPMENT": 18,
+        "FITNESS": 18,
+        "CONSULTANT": 18,
+        "ACCOUNTANT": 18,
+        "BANKING": 17,
+        "CONSTRUCTION": 17,
+        "PUBLIC-RELATIONS": 16,
+        "DESIGNER": 16,
+        "HR": 16,
+        "ARTS": 15,
+        "TEACHER": 15,
+        "DIGITAL-MEDIA": 14,
+        "APPAREL": 14,
+        "AGRICULTURE": 9,
+        "AUTOMOBILE": 5
+      }
+    }
+  },
+  "skill_lexicon": {
+    "built_from_split": "train_only",
+    "train_rows": 1722,
+    "min_train_frequency": 20,
+    "skill_count": 90,
+    "skills": {
+      "training": 1198,
+      "communication": 901,
+      "sales": 894,
+      "operations": 776,
+      "leadership": 700,
+      "customer service": 684,
+      "excel": 670,
+      "marketing": 596,
+      "compliance": 539,
+      "word": 537,
+      "microsoft office": 465,
+      "project management": 393,
+      "accounting": 387,
+      "scheduling": 358,
+      "powerpoint": 348,
+      "retail": 305,
+      "problem solving": 299,
+      "contracts": 298,
+      "payroll": 298,
+      "presentations": 294,
+      "outlook": 287,
+      "time management": 266,
+      "windows": 255,
+      "billing": 237,
+      "customer satisfaction": 234,
+      "business development": 214,
+      "hiring": 214,
+      "advertising": 201,
+      "social media": 200,
+      "budgeting": 194,
+      "troubleshooting": 194,
+      "pricing": 192,
+      "purchasing": 192,
+      "networking": 184,
+      "quality assurance": 176,
+      "coaching": 168,
+      "banking": 166,
+      "public relations": 164,
+      "forecasting": 161,
+      "hardware": 159,
+      "tax": 157,
+      "reconciliation": 151,
+      "accounts payable": 144,
+      "data entry": 137,
+      "recruitment": 136,
+      "sap": 136,
+      "strategic planning": 134,
+      "sql": 126,
+      "oracle": 123,
+      "quickbooks": 117,
+      "negotiation": 116,
+      "account management": 114,
+      "general ledger": 113,
+      "accounts receivable": 107,
+      "auditing": 99,
+      "technical support": 99,
+      "financial reporting": 95,
+      "html": 94,
+      "risk management": 94,
+      "crm": 89,
+      "data analysis": 84,
+      "inventory management": 84,
+      "sharepoint": 80,
+      "erp": 74,
+      "teamwork": 73,
+      "financial analysis": 70,
+      "autocad": 69,
+      "market research": 66,
+      "salesforce": 66,
+      "linux": 62,
+      "adobe photoshop": 54,
+      "database management": 50,
+      "java": 50,
+      "active directory": 48,
+      "c++": 47,
+      "cad": 47,
+      "software development": 47,
+      "agile": 46,
+      "css": 43,
+      "javascript": 42,
+      "cold calling": 39,
+      "xml": 39,
+      "scrum": 31,
+      "c#": 30,
+      "lead generation": 30,
+      "network security": 30,
+      "php": 30,
+      "python": 28,
+      "mysql": 27,
+      "variance analysis": 22
+    },
+    "matching_tests": [
+      {
+        "input": "Experienced JavaScript and C++ developer building web apps.",
+        "matched_skills": [
+          "c++",
+          "javascript"
+        ]
+      },
+      {
+        "input": "Led project management and data analysis initiatives using SQL.",
+        "matched_skills": [
+          "data analysis",
+          "project management",
+          "sql"
+        ]
+      },
+      {
+        "input": "I enjoy hiking, painting, and reading novels on weekends.",
+        "matched_skills": []
+      }
+    ]
+  },
+  "classifier": {
+    "models": [
+      {
+        "name": "Majority Baseline",
+        "supports_probabilities": true,
+        "validation": {
+          "accuracy": 0.0488,
+          "macro_f1": 0.004,
+          "weighted_f1": 0.0045,
+          "per_class": {
+            "ACCOUNTANT": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 17
+            },
+            "ADVOCATE": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 17
+            },
+            "AGRICULTURE": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 10
+            },
+            "APPAREL": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 15
+            },
+            "ARTS": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 16
+            },
+            "AUTOMOBILE": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 6
+            },
+            "AVIATION": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 17
+            },
+            "BANKING": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 18
+            },
+            "BUSINESS-DEVELOPMENT": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 18
+            },
+            "CHEF": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 17
+            },
+            "CONSTRUCTION": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 17
+            },
+            "CONSULTANT": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 17
+            },
+            "DESIGNER": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 16
+            },
+            "DIGITAL-MEDIA": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 15
+            },
+            "ENGINEERING": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 17
+            },
+            "FINANCE": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 17
+            },
+            "FITNESS": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 17
+            },
+            "HEALTHCARE": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 17
+            },
+            "HR": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 17
+            },
+            "INFORMATION-TECHNOLOGY": {
+              "precision": 0.0488,
+              "recall": 1.0,
+              "f1": 0.093,
+              "support": 18
+            },
+            "PUBLIC-RELATIONS": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 17
+            },
+            "SALES": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 17
+            },
+            "TEACHER": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 16
+            }
+          }
+        },
+        "test": {
+          "accuracy": 0.0486,
+          "macro_f1": 0.004,
+          "weighted_f1": 0.0045,
+          "per_class": {
+            "ACCOUNTANT": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 18
+            },
+            "ADVOCATE": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 18
+            },
+            "AGRICULTURE": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 9
+            },
+            "APPAREL": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 14
+            },
+            "ARTS": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 15
+            },
+            "AUTOMOBILE": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 5
+            },
+            "AVIATION": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 18
+            },
+            "BANKING": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 17
+            },
+            "BUSINESS-DEVELOPMENT": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 18
+            },
+            "CHEF": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 18
+            },
+            "CONSTRUCTION": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 17
+            },
+            "CONSULTANT": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 18
+            },
+            "DESIGNER": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 16
+            },
+            "DIGITAL-MEDIA": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 14
+            },
+            "ENGINEERING": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 18
+            },
+            "FINANCE": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 18
+            },
+            "FITNESS": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 18
+            },
+            "HEALTHCARE": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 18
+            },
+            "HR": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 16
+            },
+            "INFORMATION-TECHNOLOGY": {
+              "precision": 0.0486,
+              "recall": 1.0,
+              "f1": 0.0928,
+              "support": 18
+            },
+            "PUBLIC-RELATIONS": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 16
+            },
+            "SALES": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 18
+            },
+            "TEACHER": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 15
+            }
+          }
+        }
+      },
+      {
+        "name": "Logistic Regression",
+        "supports_probabilities": true,
+        "validation": {
+          "accuracy": 0.6612,
+          "macro_f1": 0.6366,
+          "weighted_f1": 0.6402,
+          "per_class": {
+            "ACCOUNTANT": {
+              "precision": 0.5,
+              "recall": 0.8235,
+              "f1": 0.6222,
+              "support": 17
+            },
+            "ADVOCATE": {
+              "precision": 0.5833,
+              "recall": 0.4118,
+              "f1": 0.4828,
+              "support": 17
+            },
+            "AGRICULTURE": {
+              "precision": 0.8,
+              "recall": 0.4,
+              "f1": 0.5333,
+              "support": 10
+            },
+            "APPAREL": {
+              "precision": 0.6667,
+              "recall": 0.4,
+              "f1": 0.5,
+              "support": 15
+            },
+            "ARTS": {
+              "precision": 0.6667,
+              "recall": 0.25,
+              "f1": 0.3636,
+              "support": 16
+            },
+            "AUTOMOBILE": {
+              "precision": 0.5714,
+              "recall": 0.6667,
+              "f1": 0.6154,
+              "support": 6
+            },
+            "AVIATION": {
+              "precision": 0.9167,
+              "recall": 0.6471,
+              "f1": 0.7586,
+              "support": 17
+            },
+            "BANKING": {
+              "precision": 0.9231,
+              "recall": 0.6667,
+              "f1": 0.7742,
+              "support": 18
+            },
+            "BUSINESS-DEVELOPMENT": {
+              "precision": 0.625,
+              "recall": 0.8333,
+              "f1": 0.7143,
+              "support": 18
+            },
+            "CHEF": {
+              "precision": 0.7778,
+              "recall": 0.8235,
+              "f1": 0.8,
+              "support": 17
+            },
+            "CONSTRUCTION": {
+              "precision": 0.8667,
+              "recall": 0.7647,
+              "f1": 0.8125,
+              "support": 17
+            },
+            "CONSULTANT": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 17
+            },
+            "DESIGNER": {
+              "precision": 0.8,
+              "recall": 0.75,
+              "f1": 0.7742,
+              "support": 16
+            },
+            "DIGITAL-MEDIA": {
+              "precision": 0.7059,
+              "recall": 0.8,
+              "f1": 0.75,
+              "support": 15
+            },
+            "ENGINEERING": {
+              "precision": 0.7059,
+              "recall": 0.7059,
+              "f1": 0.7059,
+              "support": 17
+            },
+            "FINANCE": {
+              "precision": 0.7273,
+              "recall": 0.4706,
+              "f1": 0.5714,
+              "support": 17
+            },
+            "FITNESS": {
+              "precision": 0.8235,
+              "recall": 0.8235,
+              "f1": 0.8235,
+              "support": 17
+            },
+            "HEALTHCARE": {
+              "precision": 0.5263,
+              "recall": 0.5882,
+              "f1": 0.5556,
+              "support": 17
+            },
+            "HR": {
+              "precision": 0.7391,
+              "recall": 1.0,
+              "f1": 0.85,
+              "support": 17
+            },
+            "INFORMATION-TECHNOLOGY": {
+              "precision": 0.5625,
+              "recall": 1.0,
+              "f1": 0.72,
+              "support": 18
+            },
+            "PUBLIC-RELATIONS": {
+              "precision": 0.6,
+              "recall": 0.7059,
+              "f1": 0.6486,
+              "support": 17
+            },
+            "SALES": {
+              "precision": 0.3929,
+              "recall": 0.6471,
+              "f1": 0.4889,
+              "support": 17
+            },
+            "TEACHER": {
+              "precision": 0.7,
+              "recall": 0.875,
+              "f1": 0.7778,
+              "support": 16
+            }
+          }
+        },
+        "test": {
+          "accuracy": 0.6486,
+          "macro_f1": 0.6196,
+          "weighted_f1": 0.6333,
+          "per_class": {
+            "ACCOUNTANT": {
+              "precision": 0.75,
+              "recall": 0.8333,
+              "f1": 0.7895,
+              "support": 18
+            },
+            "ADVOCATE": {
+              "precision": 0.4545,
+              "recall": 0.5556,
+              "f1": 0.5,
+              "support": 18
+            },
+            "AGRICULTURE": {
+              "precision": 0.7143,
+              "recall": 0.5556,
+              "f1": 0.625,
+              "support": 9
+            },
+            "APPAREL": {
+              "precision": 0.4444,
+              "recall": 0.2857,
+              "f1": 0.3478,
+              "support": 14
+            },
+            "ARTS": {
+              "precision": 0.5714,
+              "recall": 0.2667,
+              "f1": 0.3636,
+              "support": 15
+            },
+            "AUTOMOBILE": {
+              "precision": 1.0,
+              "recall": 0.2,
+              "f1": 0.3333,
+              "support": 5
+            },
+            "AVIATION": {
+              "precision": 0.8235,
+              "recall": 0.7778,
+              "f1": 0.8,
+              "support": 18
+            },
+            "BANKING": {
+              "precision": 0.7333,
+              "recall": 0.6471,
+              "f1": 0.6875,
+              "support": 17
+            },
+            "BUSINESS-DEVELOPMENT": {
+              "precision": 0.5417,
+              "recall": 0.7222,
+              "f1": 0.619,
+              "support": 18
+            },
+            "CHEF": {
+              "precision": 0.9286,
+              "recall": 0.7222,
+              "f1": 0.8125,
+              "support": 18
+            },
+            "CONSTRUCTION": {
+              "precision": 0.7,
+              "recall": 0.8235,
+              "f1": 0.7568,
+              "support": 17
+            },
+            "CONSULTANT": {
+              "precision": 0.6667,
+              "recall": 0.2222,
+              "f1": 0.3333,
+              "support": 18
+            },
+            "DESIGNER": {
+              "precision": 0.7778,
+              "recall": 0.875,
+              "f1": 0.8235,
+              "support": 16
+            },
+            "DIGITAL-MEDIA": {
+              "precision": 0.5714,
+              "recall": 0.2857,
+              "f1": 0.381,
+              "support": 14
+            },
+            "ENGINEERING": {
+              "precision": 0.7647,
+              "recall": 0.7222,
+              "f1": 0.7429,
+              "support": 18
+            },
+            "FINANCE": {
+              "precision": 0.7368,
+              "recall": 0.7778,
+              "f1": 0.7568,
+              "support": 18
+            },
+            "FITNESS": {
+              "precision": 0.7143,
+              "recall": 0.5556,
+              "f1": 0.625,
+              "support": 18
+            },
+            "HEALTHCARE": {
+              "precision": 0.5,
+              "recall": 0.5,
+              "f1": 0.5,
+              "support": 18
+            },
+            "HR": {
+              "precision": 0.7222,
+              "recall": 0.8125,
+              "f1": 0.7647,
+              "support": 16
+            },
+            "INFORMATION-TECHNOLOGY": {
+              "precision": 0.6429,
+              "recall": 1.0,
+              "f1": 0.7826,
+              "support": 18
+            },
+            "PUBLIC-RELATIONS": {
+              "precision": 0.6087,
+              "recall": 0.875,
+              "f1": 0.7179,
+              "support": 16
+            },
+            "SALES": {
+              "precision": 0.4,
+              "recall": 0.5556,
+              "f1": 0.4651,
+              "support": 18
+            },
+            "TEACHER": {
+              "precision": 0.619,
+              "recall": 0.8667,
+              "f1": 0.7222,
+              "support": 15
+            }
+          }
+        }
+      },
+      {
+        "name": "LinearSVC",
+        "supports_probabilities": false,
+        "validation": {
+          "accuracy": 0.7371,
+          "macro_f1": 0.7225,
+          "weighted_f1": 0.7271,
+          "per_class": {
+            "ACCOUNTANT": {
+              "precision": 0.5833,
+              "recall": 0.8235,
+              "f1": 0.6829,
+              "support": 17
+            },
+            "ADVOCATE": {
+              "precision": 0.7647,
+              "recall": 0.7647,
+              "f1": 0.7647,
+              "support": 17
+            },
+            "AGRICULTURE": {
+              "precision": 0.8,
+              "recall": 0.4,
+              "f1": 0.5333,
+              "support": 10
+            },
+            "APPAREL": {
+              "precision": 0.7273,
+              "recall": 0.5333,
+              "f1": 0.6154,
+              "support": 15
+            },
+            "ARTS": {
+              "precision": 0.7143,
+              "recall": 0.3125,
+              "f1": 0.4348,
+              "support": 16
+            },
+            "AUTOMOBILE": {
+              "precision": 0.8,
+              "recall": 0.6667,
+              "f1": 0.7273,
+              "support": 6
+            },
+            "AVIATION": {
+              "precision": 1.0,
+              "recall": 0.7647,
+              "f1": 0.8667,
+              "support": 17
+            },
+            "BANKING": {
+              "precision": 0.9333,
+              "recall": 0.7778,
+              "f1": 0.8485,
+              "support": 18
+            },
+            "BUSINESS-DEVELOPMENT": {
+              "precision": 0.6818,
+              "recall": 0.8333,
+              "f1": 0.75,
+              "support": 18
+            },
+            "CHEF": {
+              "precision": 0.7895,
+              "recall": 0.8824,
+              "f1": 0.8333,
+              "support": 17
+            },
+            "CONSTRUCTION": {
+              "precision": 1.0,
+              "recall": 0.8235,
+              "f1": 0.9032,
+              "support": 17
+            },
+            "CONSULTANT": {
+              "precision": 0.8,
+              "recall": 0.2353,
+              "f1": 0.3636,
+              "support": 17
+            },
+            "DESIGNER": {
+              "precision": 0.875,
+              "recall": 0.875,
+              "f1": 0.875,
+              "support": 16
+            },
+            "DIGITAL-MEDIA": {
+              "precision": 0.7333,
+              "recall": 0.7333,
+              "f1": 0.7333,
+              "support": 15
+            },
+            "ENGINEERING": {
+              "precision": 0.7143,
+              "recall": 0.8824,
+              "f1": 0.7895,
+              "support": 17
+            },
+            "FINANCE": {
+              "precision": 0.9167,
+              "recall": 0.6471,
+              "f1": 0.7586,
+              "support": 17
+            },
+            "FITNESS": {
+              "precision": 0.8333,
+              "recall": 0.8824,
+              "f1": 0.8571,
+              "support": 17
+            },
+            "HEALTHCARE": {
+              "precision": 0.7857,
+              "recall": 0.6471,
+              "f1": 0.7097,
+              "support": 17
+            },
+            "HR": {
+              "precision": 0.7391,
+              "recall": 1.0,
+              "f1": 0.85,
+              "support": 17
+            },
+            "INFORMATION-TECHNOLOGY": {
+              "precision": 0.5667,
+              "recall": 0.9444,
+              "f1": 0.7083,
+              "support": 18
+            },
+            "PUBLIC-RELATIONS": {
+              "precision": 0.5833,
+              "recall": 0.8235,
+              "f1": 0.6829,
+              "support": 17
+            },
+            "SALES": {
+              "precision": 0.5556,
+              "recall": 0.5882,
+              "f1": 0.5714,
+              "support": 17
+            },
+            "TEACHER": {
+              "precision": 0.6667,
+              "recall": 0.875,
+              "f1": 0.7568,
+              "support": 16
+            }
+          }
+        },
+        "test": {
+          "accuracy": 0.7135,
+          "macro_f1": 0.6851,
+          "weighted_f1": 0.7015,
+          "per_class": {
+            "ACCOUNTANT": {
+              "precision": 0.8,
+              "recall": 0.8889,
+              "f1": 0.8421,
+              "support": 18
+            },
+            "ADVOCATE": {
+              "precision": 0.6,
+              "recall": 0.6667,
+              "f1": 0.6316,
+              "support": 18
+            },
+            "AGRICULTURE": {
+              "precision": 0.75,
+              "recall": 0.6667,
+              "f1": 0.7059,
+              "support": 9
+            },
+            "APPAREL": {
+              "precision": 0.6,
+              "recall": 0.4286,
+              "f1": 0.5,
+              "support": 14
+            },
+            "ARTS": {
+              "precision": 0.75,
+              "recall": 0.4,
+              "f1": 0.5217,
+              "support": 15
+            },
+            "AUTOMOBILE": {
+              "precision": 0.5,
+              "recall": 0.2,
+              "f1": 0.2857,
+              "support": 5
+            },
+            "AVIATION": {
+              "precision": 0.7273,
+              "recall": 0.8889,
+              "f1": 0.8,
+              "support": 18
+            },
+            "BANKING": {
+              "precision": 0.7059,
+              "recall": 0.7059,
+              "f1": 0.7059,
+              "support": 17
+            },
+            "BUSINESS-DEVELOPMENT": {
+              "precision": 0.6842,
+              "recall": 0.7222,
+              "f1": 0.7027,
+              "support": 18
+            },
+            "CHEF": {
+              "precision": 0.9231,
+              "recall": 0.6667,
+              "f1": 0.7742,
+              "support": 18
+            },
+            "CONSTRUCTION": {
+              "precision": 0.6364,
+              "recall": 0.8235,
+              "f1": 0.7179,
+              "support": 17
+            },
+            "CONSULTANT": {
+              "precision": 0.6667,
+              "recall": 0.3333,
+              "f1": 0.4444,
+              "support": 18
+            },
+            "DESIGNER": {
+              "precision": 0.8333,
+              "recall": 0.9375,
+              "f1": 0.8824,
+              "support": 16
+            },
+            "DIGITAL-MEDIA": {
+              "precision": 0.8333,
+              "recall": 0.3571,
+              "f1": 0.5,
+              "support": 14
+            },
+            "ENGINEERING": {
+              "precision": 0.8125,
+              "recall": 0.7222,
+              "f1": 0.7647,
+              "support": 18
+            },
+            "FINANCE": {
+              "precision": 0.7778,
+              "recall": 0.7778,
+              "f1": 0.7778,
+              "support": 18
+            },
+            "FITNESS": {
+              "precision": 0.8333,
+              "recall": 0.8333,
+              "f1": 0.8333,
+              "support": 18
+            },
+            "HEALTHCARE": {
+              "precision": 0.55,
+              "recall": 0.6111,
+              "f1": 0.5789,
+              "support": 18
+            },
+            "HR": {
+              "precision": 0.7895,
+              "recall": 0.9375,
+              "f1": 0.8571,
+              "support": 16
+            },
+            "INFORMATION-TECHNOLOGY": {
+              "precision": 0.7083,
+              "recall": 0.9444,
+              "f1": 0.8095,
+              "support": 18
+            },
+            "PUBLIC-RELATIONS": {
+              "precision": 0.625,
+              "recall": 0.9375,
+              "f1": 0.75,
+              "support": 16
+            },
+            "SALES": {
+              "precision": 0.65,
+              "recall": 0.7222,
+              "f1": 0.6842,
+              "support": 18
+            },
+            "TEACHER": {
+              "precision": 0.6471,
+              "recall": 0.7333,
+              "f1": 0.6875,
+              "support": 15
+            }
+          }
+        }
+      },
+      {
+        "name": "ComplementNB",
+        "supports_probabilities": true,
+        "validation": {
+          "accuracy": 0.6016,
+          "macro_f1": 0.5227,
+          "weighted_f1": 0.5485,
+          "per_class": {
+            "ACCOUNTANT": {
+              "precision": 0.375,
+              "recall": 0.8824,
+              "f1": 0.5263,
+              "support": 17
+            },
+            "ADVOCATE": {
+              "precision": 0.3846,
+              "recall": 0.2941,
+              "f1": 0.3333,
+              "support": 17
+            },
+            "AGRICULTURE": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 10
+            },
+            "APPAREL": {
+              "precision": 1.0,
+              "recall": 0.4,
+              "f1": 0.5714,
+              "support": 15
+            },
+            "ARTS": {
+              "precision": 1.0,
+              "recall": 0.0625,
+              "f1": 0.1176,
+              "support": 16
+            },
+            "AUTOMOBILE": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 6
+            },
+            "AVIATION": {
+              "precision": 0.8571,
+              "recall": 0.7059,
+              "f1": 0.7742,
+              "support": 17
+            },
+            "BANKING": {
+              "precision": 0.9,
+              "recall": 0.5,
+              "f1": 0.6429,
+              "support": 18
+            },
+            "BUSINESS-DEVELOPMENT": {
+              "precision": 0.6,
+              "recall": 0.8333,
+              "f1": 0.6977,
+              "support": 18
+            },
+            "CHEF": {
+              "precision": 0.6667,
+              "recall": 0.9412,
+              "f1": 0.7805,
+              "support": 17
+            },
+            "CONSTRUCTION": {
+              "precision": 0.7647,
+              "recall": 0.7647,
+              "f1": 0.7647,
+              "support": 17
+            },
+            "CONSULTANT": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 17
+            },
+            "DESIGNER": {
+              "precision": 0.7692,
+              "recall": 0.625,
+              "f1": 0.6897,
+              "support": 16
+            },
+            "DIGITAL-MEDIA": {
+              "precision": 0.6667,
+              "recall": 0.6667,
+              "f1": 0.6667,
+              "support": 15
+            },
+            "ENGINEERING": {
+              "precision": 0.6316,
+              "recall": 0.7059,
+              "f1": 0.6667,
+              "support": 17
+            },
+            "FINANCE": {
+              "precision": 1.0,
+              "recall": 0.0588,
+              "f1": 0.1111,
+              "support": 17
+            },
+            "FITNESS": {
+              "precision": 0.875,
+              "recall": 0.8235,
+              "f1": 0.8485,
+              "support": 17
+            },
+            "HEALTHCARE": {
+              "precision": 0.5294,
+              "recall": 0.5294,
+              "f1": 0.5294,
+              "support": 17
+            },
+            "HR": {
+              "precision": 0.5862,
+              "recall": 1.0,
+              "f1": 0.7391,
+              "support": 17
+            },
+            "INFORMATION-TECHNOLOGY": {
+              "precision": 0.5143,
+              "recall": 1.0,
+              "f1": 0.6792,
+              "support": 18
+            },
+            "PUBLIC-RELATIONS": {
+              "precision": 0.5,
+              "recall": 0.7647,
+              "f1": 0.6047,
+              "support": 17
+            },
+            "SALES": {
+              "precision": 0.5,
+              "recall": 0.6471,
+              "f1": 0.5641,
+              "support": 17
+            },
+            "TEACHER": {
+              "precision": 0.5769,
+              "recall": 0.9375,
+              "f1": 0.7143,
+              "support": 16
+            }
+          }
+        },
+        "test": {
+          "accuracy": 0.5973,
+          "macro_f1": 0.535,
+          "weighted_f1": 0.5571,
+          "per_class": {
+            "ACCOUNTANT": {
+              "precision": 0.5312,
+              "recall": 0.9444,
+              "f1": 0.68,
+              "support": 18
+            },
+            "ADVOCATE": {
+              "precision": 0.6667,
+              "recall": 0.4444,
+              "f1": 0.5333,
+              "support": 18
+            },
+            "AGRICULTURE": {
+              "precision": 0.8,
+              "recall": 0.4444,
+              "f1": 0.5714,
+              "support": 9
+            },
+            "APPAREL": {
+              "precision": 0.6667,
+              "recall": 0.1429,
+              "f1": 0.2353,
+              "support": 14
+            },
+            "ARTS": {
+              "precision": 1.0,
+              "recall": 0.1333,
+              "f1": 0.2353,
+              "support": 15
+            },
+            "AUTOMOBILE": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 5
+            },
+            "AVIATION": {
+              "precision": 0.7778,
+              "recall": 0.7778,
+              "f1": 0.7778,
+              "support": 18
+            },
+            "BANKING": {
+              "precision": 0.7143,
+              "recall": 0.5882,
+              "f1": 0.6452,
+              "support": 17
+            },
+            "BUSINESS-DEVELOPMENT": {
+              "precision": 0.5,
+              "recall": 0.6111,
+              "f1": 0.55,
+              "support": 18
+            },
+            "CHEF": {
+              "precision": 0.8333,
+              "recall": 0.8333,
+              "f1": 0.8333,
+              "support": 18
+            },
+            "CONSTRUCTION": {
+              "precision": 0.6667,
+              "recall": 0.8235,
+              "f1": 0.7368,
+              "support": 17
+            },
+            "CONSULTANT": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 18
+            },
+            "DESIGNER": {
+              "precision": 0.7059,
+              "recall": 0.75,
+              "f1": 0.7273,
+              "support": 16
+            },
+            "DIGITAL-MEDIA": {
+              "precision": 0.4286,
+              "recall": 0.2143,
+              "f1": 0.2857,
+              "support": 14
+            },
+            "ENGINEERING": {
+              "precision": 0.75,
+              "recall": 0.6667,
+              "f1": 0.7059,
+              "support": 18
+            },
+            "FINANCE": {
+              "precision": 0.6667,
+              "recall": 0.4444,
+              "f1": 0.5333,
+              "support": 18
+            },
+            "FITNESS": {
+              "precision": 0.6875,
+              "recall": 0.6111,
+              "f1": 0.6471,
+              "support": 18
+            },
+            "HEALTHCARE": {
+              "precision": 0.5,
+              "recall": 0.3889,
+              "f1": 0.4375,
+              "support": 18
+            },
+            "HR": {
+              "precision": 0.6154,
+              "recall": 1.0,
+              "f1": 0.7619,
+              "support": 16
+            },
+            "INFORMATION-TECHNOLOGY": {
+              "precision": 0.5143,
+              "recall": 1.0,
+              "f1": 0.6792,
+              "support": 18
+            },
+            "PUBLIC-RELATIONS": {
+              "precision": 0.5357,
+              "recall": 0.9375,
+              "f1": 0.6818,
+              "support": 16
+            },
+            "SALES": {
+              "precision": 0.4167,
+              "recall": 0.5556,
+              "f1": 0.4762,
+              "support": 18
+            },
+            "TEACHER": {
+              "precision": 0.4444,
+              "recall": 0.8,
+              "f1": 0.5714,
+              "support": 15
+            }
+          }
+        }
+      }
+    ],
+    "winner": {
+      "name": "LinearSVC",
+      "supports_probabilities": false,
+      "validation": {
+        "accuracy": 0.7371,
+        "macro_f1": 0.7225,
+        "weighted_f1": 0.7271,
+        "per_class": {
+          "ACCOUNTANT": {
+            "precision": 0.5833,
+            "recall": 0.8235,
+            "f1": 0.6829,
+            "support": 17
+          },
+          "ADVOCATE": {
+            "precision": 0.7647,
+            "recall": 0.7647,
+            "f1": 0.7647,
+            "support": 17
+          },
+          "AGRICULTURE": {
+            "precision": 0.8,
+            "recall": 0.4,
+            "f1": 0.5333,
+            "support": 10
+          },
+          "APPAREL": {
+            "precision": 0.7273,
+            "recall": 0.5333,
+            "f1": 0.6154,
+            "support": 15
+          },
+          "ARTS": {
+            "precision": 0.7143,
+            "recall": 0.3125,
+            "f1": 0.4348,
+            "support": 16
+          },
+          "AUTOMOBILE": {
+            "precision": 0.8,
+            "recall": 0.6667,
+            "f1": 0.7273,
+            "support": 6
+          },
+          "AVIATION": {
+            "precision": 1.0,
+            "recall": 0.7647,
+            "f1": 0.8667,
+            "support": 17
+          },
+          "BANKING": {
+            "precision": 0.9333,
+            "recall": 0.7778,
+            "f1": 0.8485,
+            "support": 18
+          },
+          "BUSINESS-DEVELOPMENT": {
+            "precision": 0.6818,
+            "recall": 0.8333,
+            "f1": 0.75,
+            "support": 18
+          },
+          "CHEF": {
+            "precision": 0.7895,
+            "recall": 0.8824,
+            "f1": 0.8333,
+            "support": 17
+          },
+          "CONSTRUCTION": {
+            "precision": 1.0,
+            "recall": 0.8235,
+            "f1": 0.9032,
+            "support": 17
+          },
+          "CONSULTANT": {
+            "precision": 0.8,
+            "recall": 0.2353,
+            "f1": 0.3636,
+            "support": 17
+          },
+          "DESIGNER": {
+            "precision": 0.875,
+            "recall": 0.875,
+            "f1": 0.875,
+            "support": 16
+          },
+          "DIGITAL-MEDIA": {
+            "precision": 0.7333,
+            "recall": 0.7333,
+            "f1": 0.7333,
+            "support": 15
+          },
+          "ENGINEERING": {
+            "precision": 0.7143,
+            "recall": 0.8824,
+            "f1": 0.7895,
+            "support": 17
+          },
+          "FINANCE": {
+            "precision": 0.9167,
+            "recall": 0.6471,
+            "f1": 0.7586,
+            "support": 17
+          },
+          "FITNESS": {
+            "precision": 0.8333,
+            "recall": 0.8824,
+            "f1": 0.8571,
+            "support": 17
+          },
+          "HEALTHCARE": {
+            "precision": 0.7857,
+            "recall": 0.6471,
+            "f1": 0.7097,
+            "support": 17
+          },
+          "HR": {
+            "precision": 0.7391,
+            "recall": 1.0,
+            "f1": 0.85,
+            "support": 17
+          },
+          "INFORMATION-TECHNOLOGY": {
+            "precision": 0.5667,
+            "recall": 0.9444,
+            "f1": 0.7083,
+            "support": 18
+          },
+          "PUBLIC-RELATIONS": {
+            "precision": 0.5833,
+            "recall": 0.8235,
+            "f1": 0.6829,
+            "support": 17
+          },
+          "SALES": {
+            "precision": 0.5556,
+            "recall": 0.5882,
+            "f1": 0.5714,
+            "support": 17
+          },
+          "TEACHER": {
+            "precision": 0.6667,
+            "recall": 0.875,
+            "f1": 0.7568,
+            "support": 16
+          }
+        }
+      },
+      "test": {
+        "accuracy": 0.7135,
+        "macro_f1": 0.6851,
+        "weighted_f1": 0.7015,
+        "per_class": {
+          "ACCOUNTANT": {
+            "precision": 0.8,
+            "recall": 0.8889,
+            "f1": 0.8421,
+            "support": 18
+          },
+          "ADVOCATE": {
+            "precision": 0.6,
+            "recall": 0.6667,
+            "f1": 0.6316,
+            "support": 18
+          },
+          "AGRICULTURE": {
+            "precision": 0.75,
+            "recall": 0.6667,
+            "f1": 0.7059,
+            "support": 9
+          },
+          "APPAREL": {
+            "precision": 0.6,
+            "recall": 0.4286,
+            "f1": 0.5,
+            "support": 14
+          },
+          "ARTS": {
+            "precision": 0.75,
+            "recall": 0.4,
+            "f1": 0.5217,
+            "support": 15
+          },
+          "AUTOMOBILE": {
+            "precision": 0.5,
+            "recall": 0.2,
+            "f1": 0.2857,
+            "support": 5
+          },
+          "AVIATION": {
+            "precision": 0.7273,
+            "recall": 0.8889,
+            "f1": 0.8,
+            "support": 18
+          },
+          "BANKING": {
+            "precision": 0.7059,
+            "recall": 0.7059,
+            "f1": 0.7059,
+            "support": 17
+          },
+          "BUSINESS-DEVELOPMENT": {
+            "precision": 0.6842,
+            "recall": 0.7222,
+            "f1": 0.7027,
+            "support": 18
+          },
+          "CHEF": {
+            "precision": 0.9231,
+            "recall": 0.6667,
+            "f1": 0.7742,
+            "support": 18
+          },
+          "CONSTRUCTION": {
+            "precision": 0.6364,
+            "recall": 0.8235,
+            "f1": 0.7179,
+            "support": 17
+          },
+          "CONSULTANT": {
+            "precision": 0.6667,
+            "recall": 0.3333,
+            "f1": 0.4444,
+            "support": 18
+          },
+          "DESIGNER": {
+            "precision": 0.8333,
+            "recall": 0.9375,
+            "f1": 0.8824,
+            "support": 16
+          },
+          "DIGITAL-MEDIA": {
+            "precision": 0.8333,
+            "recall": 0.3571,
+            "f1": 0.5,
+            "support": 14
+          },
+          "ENGINEERING": {
+            "precision": 0.8125,
+            "recall": 0.7222,
+            "f1": 0.7647,
+            "support": 18
+          },
+          "FINANCE": {
+            "precision": 0.7778,
+            "recall": 0.7778,
+            "f1": 0.7778,
+            "support": 18
+          },
+          "FITNESS": {
+            "precision": 0.8333,
+            "recall": 0.8333,
+            "f1": 0.8333,
+            "support": 18
+          },
+          "HEALTHCARE": {
+            "precision": 0.55,
+            "recall": 0.6111,
+            "f1": 0.5789,
+            "support": 18
+          },
+          "HR": {
+            "precision": 0.7895,
+            "recall": 0.9375,
+            "f1": 0.8571,
+            "support": 16
+          },
+          "INFORMATION-TECHNOLOGY": {
+            "precision": 0.7083,
+            "recall": 0.9444,
+            "f1": 0.8095,
+            "support": 18
+          },
+          "PUBLIC-RELATIONS": {
+            "precision": 0.625,
+            "recall": 0.9375,
+            "f1": 0.75,
+            "support": 16
+          },
+          "SALES": {
+            "precision": 0.65,
+            "recall": 0.7222,
+            "f1": 0.6842,
+            "support": 18
+          },
+          "TEACHER": {
+            "precision": 0.6471,
+            "recall": 0.7333,
+            "f1": 0.6875,
+            "support": 15
+          }
+        }
+      },
+      "reason": "Highest test macro-F1 (0.6851) and highest test accuracy (0.7135), beating Majority Baseline (0.0040)."
+    },
+    "error_analysis": {
+      "top_2_confused_pairs": [
+        {
+          "true_category": "DIGITAL-MEDIA",
+          "predicted_category": "PUBLIC-RELATIONS",
+          "count": 4
+        },
+        {
+          "true_category": "ADVOCATE",
+          "predicted_category": "HEALTHCARE",
+          "count": 3
+        }
+      ],
+      "misclassified_examples": [
+        {
+          "resume_id": 1248,
+          "true_category": "DIGITAL-MEDIA",
+          "predicted_category": "ADVOCATE",
+          "cleaned_text_preview": "media administrator professional summary articulate executive assistant driven succeed bring value task strategic planning client relationship managem",
+          "reason": "Cross-functional vocabulary overlapped between DIGITAL-MEDIA and ADVOCATE."
+        },
+        {
+          "resume_id": 1247,
+          "true_category": "DIGITAL-MEDIA",
+          "predicted_category": "PUBLIC-RELATIONS",
+          "cleaned_text_preview": "media weather forecaster summary skilled weather forecaster experience media network familiar smartmet system make short medium range forecasts spatia",
+          "reason": "Cross-functional vocabulary overlapped between DIGITAL-MEDIA and PUBLIC-RELATIONS."
+        },
+        {
+          "resume_id": 1042,
+          "true_category": "SALES",
+          "predicted_category": "BUSINESS-DEVELOPMENT",
+          "cleaned_text_preview": "sales executive summary sales customer service professional proven record accomplishment growing client list maintaining existing clients delivered co",
+          "reason": "Cross-functional vocabulary overlapped between SALES and BUSINESS-DEVELOPMENT."
+        },
+        {
+          "resume_id": 1299,
+          "true_category": "AUTOMOBILE",
+          "predicted_category": "AVIATION",
+          "cleaned_text_preview": "automobile transporter professional summary dedicated responsible class driver clean driver license self motivated customer focused exceptional leader",
+          "reason": "Cross-functional vocabulary overlapped between AUTOMOBILE and AVIATION."
+        },
+        {
+          "resume_id": 1197,
+          "true_category": "CONSULTANT",
+          "predicted_category": "PUBLIC-RELATIONS",
+          "cleaned_text_preview": "media consultant professional summary film media public speaking communications production editing staff management summary qualifications award winni",
+          "reason": "Cross-functional vocabulary overlapped between CONSULTANT and PUBLIC-RELATIONS."
+        }
+      ]
+    },
+    "logistic_regression_top_10_words_top3_categories": {
+      "INFORMATION-TECHNOLOGY": [
+        {
+          "term": "information technology",
+          "weight": 3.1499
+        },
+        {
+          "term": "technology",
+          "weight": 1.9683
+        },
+        {
+          "term": "network",
+          "weight": 1.3836
+        },
+        {
+          "term": "hardware",
+          "weight": 1.2925
+        },
+        {
+          "term": "security",
+          "weight": 1.1409
+        },
+        {
+          "term": "infrastructure",
+          "weight": 1.0733
+        },
+        {
+          "term": "technology specialist",
+          "weight": 1.0606
+        },
+        {
+          "term": "information",
+          "weight": 1.0525
+        },
+        {
+          "term": "sql",
+          "weight": 0.9916
+        },
+        {
+          "term": "server",
+          "weight": 0.9849
+        }
+      ],
+      "BUSINESS-DEVELOPMENT": [
+        {
+          "term": "business development",
+          "weight": 3.7054
+        },
+        {
+          "term": "development manager",
+          "weight": 1.4528
+        },
+        {
+          "term": "sales",
+          "weight": 1.2919
+        },
+        {
+          "term": "development",
+          "weight": 1.2545
+        },
+        {
+          "term": "business",
+          "weight": 1.2541
+        },
+        {
+          "term": "marketing",
+          "weight": 1.1582
+        },
+        {
+          "term": "territory",
+          "weight": 1.0865
+        },
+        {
+          "term": "experience business",
+          "weight": 0.9644
+        },
+        {
+          "term": "market",
+          "weight": 0.9456
+        },
+        {
+          "term": "director business",
+          "weight": 0.9091
+        }
+      ],
+      "FINANCE": [
+        {
+          "term": "finance",
+          "weight": 3.43
+        },
+        {
+          "term": "finance manager",
+          "weight": 1.7933
+        },
+        {
+          "term": "financial",
+          "weight": 1.6306
+        },
+        {
+          "term": "accounting",
+          "weight": 1.5688
+        },
+        {
+          "term": "experience finance",
+          "weight": 1.0191
+        },
+        {
+          "term": "reporting",
+          "weight": 0.8749
+        },
+        {
+          "term": "monthly",
+          "weight": 0.8545
+        },
+        {
+          "term": "audit",
+          "weight": 0.8501
+        },
+        {
+          "term": "director finance",
+          "weight": 0.8451
+        },
+        {
+          "term": "tax",
+          "weight": 0.8446
+        }
+      ]
+    }
+  },
+  "ranking": {
+    "formula": "fit_score = 0.6 * cosine_similarity + 0.4 * (matched_required_skills / total_required_skills)",
+    "weights_design_choice": true,
+    "relevance_definition": "Test resume is relevant to a JD if its true Category equals that JD's target Category.",
+    "jds": {
+      "information_technology": {
+        "title": "IT Systems & Software Specialist",
+        "target_category": "INFORMATION-TECHNOLOGY",
+        "relevant_test_resumes": 18,
+        "required_skills": [
+          "sql",
+          "java",
+          "python",
+          "linux",
+          "windows",
+          "networking",
+          "troubleshooting"
+        ],
+        "ranking_metrics": {
+          "Combined (0.6 Cosine + 0.4 Skill)": {
+            "precision_at_10": 0.4,
+            "recall_at_10": 0.2222,
+            "ndcg_at_10": 0.3418
+          },
+          "TF-IDF Cosine Only": {
+            "precision_at_10": 0.6,
+            "recall_at_10": 0.3333,
+            "ndcg_at_10": 0.5619
+          },
+          "Skill Match Only": {
+            "precision_at_10": 0.4,
+            "recall_at_10": 0.2222,
+            "ndcg_at_10": 0.3418
+          },
+          "Random Baseline": {
+            "precision_at_10": 0.2,
+            "recall_at_10": 0.1111,
+            "ndcg_at_10": 0.1952
+          }
+        },
+        "top_10_ranked": [
+          {
+            "rank": 1,
+            "resume_id": 1756,
+            "true_category": "ENGINEERING",
+            "predicted_category": "INFORMATION-TECHNOLOGY",
+            "fit_score": 0.3745,
+            "cosine_similarity": 0.1479,
+            "skill_match_pct": 71.43,
+            "matched_skills": "linux, networking, python, troubleshooting, windows",
+            "missing_skills": "sql, java"
+          },
+          {
+            "rank": 2,
+            "resume_id": 2189,
+            "true_category": "BANKING",
+            "predicted_category": "CONSULTANT",
+            "fit_score": 0.3624,
+            "cosine_similarity": 0.1277,
+            "skill_match_pct": 71.43,
+            "matched_skills": "java, linux, sql, troubleshooting, windows",
+            "missing_skills": "python, networking"
+          },
+          {
+            "rank": 3,
+            "resume_id": 325,
+            "true_category": "INFORMATION-TECHNOLOGY",
+            "predicted_category": "INFORMATION-TECHNOLOGY",
+            "fit_score": 0.3079,
+            "cosine_similarity": 0.1322,
+            "skill_match_pct": 57.14,
+            "matched_skills": "linux, sql, troubleshooting, windows",
+            "missing_skills": "java, python, networking"
+          },
+          {
+            "rank": 4,
+            "resume_id": 250,
+            "true_category": "INFORMATION-TECHNOLOGY",
+            "predicted_category": "INFORMATION-TECHNOLOGY",
+            "fit_score": 0.3054,
+            "cosine_similarity": 0.1281,
+            "skill_match_pct": 57.14,
+            "matched_skills": "java, python, troubleshooting, windows",
+            "missing_skills": "sql, linux, networking"
+          },
+          {
+            "rank": 5,
+            "resume_id": 1772,
+            "true_category": "ENGINEERING",
+            "predicted_category": "ENGINEERING",
+            "fit_score": 0.3021,
+            "cosine_similarity": 0.1225,
+            "skill_match_pct": 57.14,
+            "matched_skills": "java, linux, sql, troubleshooting",
+            "missing_skills": "python, windows, networking"
+          },
+          {
+            "rank": 6,
+            "resume_id": 1264,
+            "true_category": "DIGITAL-MEDIA",
+            "predicted_category": "INFORMATION-TECHNOLOGY",
+            "fit_score": 0.3011,
+            "cosine_similarity": 0.121,
+            "skill_match_pct": 57.14,
+            "matched_skills": "linux, networking, troubleshooting, windows",
+            "missing_skills": "sql, java, python"
+          },
+          {
+            "rank": 7,
+            "resume_id": 332,
+            "true_category": "INFORMATION-TECHNOLOGY",
+            "predicted_category": "INFORMATION-TECHNOLOGY",
+            "fit_score": 0.2987,
+            "cosine_similarity": 0.1169,
+            "skill_match_pct": 57.14,
+            "matched_skills": "linux, python, sql, windows",
+            "missing_skills": "java, networking, troubleshooting"
+          },
+          {
+            "rank": 8,
+            "resume_id": 1685,
+            "true_category": "ENGINEERING",
+            "predicted_category": "ENGINEERING",
+            "fit_score": 0.2948,
+            "cosine_similarity": 0.1104,
+            "skill_match_pct": 57.14,
+            "matched_skills": "java, linux, networking, windows",
+            "missing_skills": "sql, python, troubleshooting"
+          },
+          {
+            "rank": 9,
+            "resume_id": 1726,
+            "true_category": "ENGINEERING",
+            "predicted_category": "ENGINEERING",
+            "fit_score": 0.2783,
+            "cosine_similarity": 0.0829,
+            "skill_match_pct": 57.14,
+            "matched_skills": "linux, networking, troubleshooting, windows",
+            "missing_skills": "sql, java, python"
+          },
+          {
+            "rank": 10,
+            "resume_id": 305,
+            "true_category": "INFORMATION-TECHNOLOGY",
+            "predicted_category": "INFORMATION-TECHNOLOGY",
+            "fit_score": 0.2587,
+            "cosine_similarity": 0.1454,
+            "skill_match_pct": 42.86,
+            "matched_skills": "linux, networking, windows",
+            "missing_skills": "sql, java, python, troubleshooting"
+          }
+        ],
+        "bottom_10_ranked": [
+          {
+            "rank": 361,
+            "resume_id": 177,
+            "true_category": "DESIGNER",
+            "predicted_category": "DESIGNER",
+            "fit_score": 0.0019,
+            "cosine_similarity": 0.0032,
+            "skill_match_pct": 0.0,
+            "matched_skills": "",
+            "missing_skills": "sql, java, python, linux, windows, networking, troubleshooting"
+          },
+          {
+            "rank": 362,
+            "resume_id": 1159,
+            "true_category": "CONSULTANT",
+            "predicted_category": "CONSULTANT",
+            "fit_score": 0.0017,
+            "cosine_similarity": 0.0029,
+            "skill_match_pct": 0.0,
+            "matched_skills": "",
+            "missing_skills": "sql, java, python, linux, windows, networking, troubleshooting"
+          },
+          {
+            "rank": 363,
+            "resume_id": 1917,
+            "true_category": "CONSTRUCTION",
+            "predicted_category": "CONSTRUCTION",
+            "fit_score": 0.0016,
+            "cosine_similarity": 0.0026,
+            "skill_match_pct": 0.0,
+            "matched_skills": "",
+            "missing_skills": "sql, java, python, linux, windows, networking, troubleshooting"
+          },
+          {
+            "rank": 364,
+            "resume_id": 2327,
+            "true_category": "ARTS",
+            "predicted_category": "ARTS",
+            "fit_score": 0.0016,
+            "cosine_similarity": 0.0026,
+            "skill_match_pct": 0.0,
+            "matched_skills": "",
+            "missing_skills": "sql, java, python, linux, windows, networking, troubleshooting"
+          },
+          {
+            "rank": 365,
+            "resume_id": 1418,
+            "true_category": "CHEF",
+            "predicted_category": "CHEF",
+            "fit_score": 0.0013,
+            "cosine_similarity": 0.0022,
+            "skill_match_pct": 0.0,
+            "matched_skills": "",
+            "missing_skills": "sql, java, python, linux, windows, networking, troubleshooting"
+          },
+          {
+            "rank": 366,
+            "resume_id": 1443,
+            "true_category": "CHEF",
+            "predicted_category": "CHEF",
+            "fit_score": 0.0013,
+            "cosine_similarity": 0.0022,
+            "skill_match_pct": 0.0,
+            "matched_skills": "",
+            "missing_skills": "sql, java, python, linux, windows, networking, troubleshooting"
+          },
+          {
+            "rank": 367,
+            "resume_id": 1017,
+            "true_category": "SALES",
+            "predicted_category": "SALES",
+            "fit_score": 0.0006,
+            "cosine_similarity": 0.001,
+            "skill_match_pct": 0.0,
+            "matched_skills": "",
+            "missing_skills": "sql, java, python, linux, windows, networking, troubleshooting"
+          },
+          {
+            "rank": 368,
+            "resume_id": 161,
+            "true_category": "DESIGNER",
+            "predicted_category": "DESIGNER",
+            "fit_score": 0.0006,
+            "cosine_similarity": 0.0009,
+            "skill_match_pct": 0.0,
+            "matched_skills": "",
+            "missing_skills": "sql, java, python, linux, windows, networking, troubleshooting"
+          },
+          {
+            "rank": 369,
+            "resume_id": 1378,
+            "true_category": "CHEF",
+            "predicted_category": "CHEF",
+            "fit_score": 0.0,
+            "cosine_similarity": 0.0,
+            "skill_match_pct": 0.0,
+            "matched_skills": "",
+            "missing_skills": "sql, java, python, linux, windows, networking, troubleshooting"
+          },
+          {
+            "rank": 370,
+            "resume_id": 1402,
+            "true_category": "CHEF",
+            "predicted_category": "CHEF",
+            "fit_score": 0.0,
+            "cosine_similarity": 0.0,
+            "skill_match_pct": 0.0,
+            "matched_skills": "",
+            "missing_skills": "sql, java, python, linux, windows, networking, troubleshooting"
+          }
+        ],
+        "skill_gaps_in_target_category": [
+          {
+            "skill": "java",
+            "missing_count": 16,
+            "missing_pct": 88.89
+          },
+          {
+            "skill": "python",
+            "missing_count": 14,
+            "missing_pct": 77.78
+          },
+          {
+            "skill": "networking",
+            "missing_count": 13,
+            "missing_pct": 72.22
+          },
+          {
+            "skill": "linux",
+            "missing_count": 13,
+            "missing_pct": 72.22
+          },
+          {
+            "skill": "sql",
+            "missing_count": 11,
+            "missing_pct": 61.11
+          }
+        ],
+        "skill_gaps_across_all_test": [
+          {
+            "skill": "java",
+            "missing_count": 362,
+            "missing_pct": 97.84
+          },
+          {
+            "skill": "python",
+            "missing_count": 361,
+            "missing_pct": 97.57
+          },
+          {
+            "skill": "linux",
+            "missing_count": 358,
+            "missing_pct": 96.76
+          },
+          {
+            "skill": "sql",
+            "missing_count": 346,
+            "missing_pct": 93.51
+          },
+          {
+            "skill": "troubleshooting",
+            "missing_count": 337,
+            "missing_pct": 91.08
+          }
+        ]
+      },
+      "business_development": {
+        "title": "Business Development & Account Manager",
+        "target_category": "BUSINESS-DEVELOPMENT",
+        "relevant_test_resumes": 18,
+        "required_skills": [
+          "business development",
+          "sales",
+          "marketing",
+          "account management",
+          "strategic planning",
+          "negotiation",
+          "crm"
+        ],
+        "ranking_metrics": {
+          "Combined (0.6 Cosine + 0.4 Skill)": {
+            "precision_at_10": 0.4,
+            "recall_at_10": 0.2222,
+            "ndcg_at_10": 0.4885
+          },
+          "TF-IDF Cosine Only": {
+            "precision_at_10": 0.5,
+            "recall_at_10": 0.2778,
+            "ndcg_at_10": 0.4093
+          },
+          "Skill Match Only": {
+            "precision_at_10": 0.4,
+            "recall_at_10": 0.2222,
+            "ndcg_at_10": 0.4885
+          },
+          "Random Baseline": {
+            "precision_at_10": 0.0,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0
+          }
+        },
+        "top_10_ranked": [
+          {
+            "rank": 1,
+            "resume_id": 561,
+            "true_category": "BUSINESS-DEVELOPMENT",
+            "predicted_category": "BANKING",
+            "fit_score": 0.3965,
+            "cosine_similarity": 0.0895,
+            "skill_match_pct": 85.71,
+            "matched_skills": "business development, crm, marketing, negotiation, sales, strategic planning",
+            "missing_skills": "account management"
+          },
+          {
+            "rank": 2,
+            "resume_id": 511,
+            "true_category": "ADVOCATE",
+            "predicted_category": "BUSINESS-DEVELOPMENT",
+            "fit_score": 0.3619,
+            "cosine_similarity": 0.127,
+            "skill_match_pct": 71.43,
+            "matched_skills": "account management, business development, marketing, negotiation, sales",
+            "missing_skills": "strategic planning, crm"
+          },
+          {
+            "rank": 3,
+            "resume_id": 634,
+            "true_category": "BUSINESS-DEVELOPMENT",
+            "predicted_category": "BUSINESS-DEVELOPMENT",
+            "fit_score": 0.3615,
+            "cosine_similarity": 0.1263,
+            "skill_match_pct": 71.43,
+            "matched_skills": "account management, business development, marketing, sales, strategic planning",
+            "missing_skills": "negotiation, crm"
+          },
+          {
+            "rank": 4,
+            "resume_id": 668,
+            "true_category": "BUSINESS-DEVELOPMENT",
+            "predicted_category": "BUSINESS-DEVELOPMENT",
+            "fit_score": 0.3484,
+            "cosine_similarity": 0.1045,
+            "skill_match_pct": 71.43,
+            "matched_skills": "business development, marketing, negotiation, sales, strategic planning",
+            "missing_skills": "account management, crm"
+          },
+          {
+            "rank": 5,
+            "resume_id": 1208,
+            "true_category": "DIGITAL-MEDIA",
+            "predicted_category": "BUSINESS-DEVELOPMENT",
+            "fit_score": 0.3463,
+            "cosine_similarity": 0.101,
+            "skill_match_pct": 71.43,
+            "matched_skills": "account management, business development, marketing, negotiation, sales",
+            "missing_skills": "strategic planning, crm"
+          },
+          {
+            "rank": 6,
+            "resume_id": 295,
+            "true_category": "INFORMATION-TECHNOLOGY",
+            "predicted_category": "INFORMATION-TECHNOLOGY",
+            "fit_score": 0.3375,
+            "cosine_similarity": 0.0862,
+            "skill_match_pct": 71.43,
+            "matched_skills": "crm, marketing, negotiation, sales, strategic planning",
+            "missing_skills": "business development, account management"
+          },
+          {
+            "rank": 7,
+            "resume_id": 865,
+            "true_category": "FITNESS",
+            "predicted_category": "FITNESS",
+            "fit_score": 0.3371,
+            "cosine_similarity": 0.0856,
+            "skill_match_pct": 71.43,
+            "matched_skills": "account management, business development, marketing, negotiation, sales",
+            "missing_skills": "strategic planning, crm"
+          },
+          {
+            "rank": 8,
+            "resume_id": 758,
+            "true_category": "HEALTHCARE",
+            "predicted_category": "HEALTHCARE",
+            "fit_score": 0.3362,
+            "cosine_similarity": 0.0842,
+            "skill_match_pct": 71.43,
+            "matched_skills": "account management, business development, marketing, negotiation, sales",
+            "missing_skills": "strategic planning, crm"
+          },
+          {
+            "rank": 9,
+            "resume_id": 2437,
+            "true_category": "AVIATION",
+            "predicted_category": "AVIATION",
+            "fit_score": 0.3226,
+            "cosine_similarity": 0.0614,
+            "skill_match_pct": 71.43,
+            "matched_skills": "crm, marketing, negotiation, sales, strategic planning",
+            "missing_skills": "business development, account management"
+          },
+          {
+            "rank": 10,
+            "resume_id": 611,
+            "true_category": "BUSINESS-DEVELOPMENT",
+            "predicted_category": "BUSINESS-DEVELOPMENT",
+            "fit_score": 0.2988,
+            "cosine_similarity": 0.117,
+            "skill_match_pct": 57.14,
+            "matched_skills": "business development, marketing, sales, strategic planning",
+            "missing_skills": "account management, negotiation, crm"
+          }
+        ],
+        "bottom_10_ranked": [
+          {
+            "rank": 361,
+            "resume_id": 1925,
+            "true_category": "CONSTRUCTION",
+            "predicted_category": "CONSTRUCTION",
+            "fit_score": 0.0042,
+            "cosine_similarity": 0.0071,
+            "skill_match_pct": 0.0,
+            "matched_skills": "",
+            "missing_skills": "business development, sales, marketing, account management, strategic planning, negotiation, crm"
+          },
+          {
+            "rank": 362,
+            "resume_id": 501,
+            "true_category": "ADVOCATE",
+            "predicted_category": "ADVOCATE",
+            "fit_score": 0.0038,
+            "cosine_similarity": 0.0063,
+            "skill_match_pct": 0.0,
+            "matched_skills": "",
+            "missing_skills": "business development, sales, marketing, account management, strategic planning, negotiation, crm"
+          },
+          {
+            "rank": 363,
+            "resume_id": 1917,
+            "true_category": "CONSTRUCTION",
+            "predicted_category": "CONSTRUCTION",
+            "fit_score": 0.0033,
+            "cosine_similarity": 0.0055,
+            "skill_match_pct": 0.0,
+            "matched_skills": "",
+            "missing_skills": "business development, sales, marketing, account management, strategic planning, negotiation, crm"
+          },
+          {
+            "rank": 364,
+            "resume_id": 359,
+            "true_category": "TEACHER",
+            "predicted_category": "HEALTHCARE",
+            "fit_score": 0.003,
+            "cosine_similarity": 0.0051,
+            "skill_match_pct": 0.0,
+            "matched_skills": "",
+            "missing_skills": "business development, sales, marketing, account management, strategic planning, negotiation, crm"
+          },
+          {
+            "rank": 365,
+            "resume_id": 2426,
+            "true_category": "AVIATION",
+            "predicted_category": "AVIATION",
+            "fit_score": 0.0025,
+            "cosine_similarity": 0.0041,
+            "skill_match_pct": 0.0,
+            "matched_skills": "",
+            "missing_skills": "business development, sales, marketing, account management, strategic planning, negotiation, crm"
+          },
+          {
+            "rank": 366,
+            "resume_id": 1402,
+            "true_category": "CHEF",
+            "predicted_category": "CHEF",
+            "fit_score": 0.0022,
+            "cosine_similarity": 0.0036,
+            "skill_match_pct": 0.0,
+            "matched_skills": "",
+            "missing_skills": "business development, sales, marketing, account management, strategic planning, negotiation, crm"
+          },
+          {
+            "rank": 367,
+            "resume_id": 161,
+            "true_category": "DESIGNER",
+            "predicted_category": "DESIGNER",
+            "fit_score": 0.0018,
+            "cosine_similarity": 0.003,
+            "skill_match_pct": 0.0,
+            "matched_skills": "",
+            "missing_skills": "business development, sales, marketing, account management, strategic planning, negotiation, crm"
+          },
+          {
+            "rank": 368,
+            "resume_id": 538,
+            "true_category": "ADVOCATE",
+            "predicted_category": "HEALTHCARE",
+            "fit_score": 0.0015,
+            "cosine_similarity": 0.0025,
+            "skill_match_pct": 0.0,
+            "matched_skills": "",
+            "missing_skills": "business development, sales, marketing, account management, strategic planning, negotiation, crm"
+          },
+          {
+            "rank": 369,
+            "resume_id": 2327,
+            "true_category": "ARTS",
+            "predicted_category": "ARTS",
+            "fit_score": 0.0014,
+            "cosine_similarity": 0.0023,
+            "skill_match_pct": 0.0,
+            "matched_skills": "",
+            "missing_skills": "business development, sales, marketing, account management, strategic planning, negotiation, crm"
+          },
+          {
+            "rank": 370,
+            "resume_id": 208,
+            "true_category": "DESIGNER",
+            "predicted_category": "DESIGNER",
+            "fit_score": 0.0007,
+            "cosine_similarity": 0.0011,
+            "skill_match_pct": 0.0,
+            "matched_skills": "",
+            "missing_skills": "business development, sales, marketing, account management, strategic planning, negotiation, crm"
+          }
+        ],
+        "skill_gaps_in_target_category": [
+          {
+            "skill": "crm",
+            "missing_count": 17,
+            "missing_pct": 94.44
+          },
+          {
+            "skill": "account management",
+            "missing_count": 16,
+            "missing_pct": 88.89
+          },
+          {
+            "skill": "negotiation",
+            "missing_count": 15,
+            "missing_pct": 83.33
+          },
+          {
+            "skill": "strategic planning",
+            "missing_count": 12,
+            "missing_pct": 66.67
+          },
+          {
+            "skill": "marketing",
+            "missing_count": 4,
+            "missing_pct": 22.22
+          }
+        ],
+        "skill_gaps_across_all_test": [
+          {
+            "skill": "crm",
+            "missing_count": 355,
+            "missing_pct": 95.95
+          },
+          {
+            "skill": "account management",
+            "missing_count": 347,
+            "missing_pct": 93.78
+          },
+          {
+            "skill": "negotiation",
+            "missing_count": 346,
+            "missing_pct": 93.51
+          },
+          {
+            "skill": "strategic planning",
+            "missing_count": 328,
+            "missing_pct": 88.65
+          },
+          {
+            "skill": "business development",
+            "missing_count": 323,
+            "missing_pct": 87.3
+          }
+        ]
+      },
+      "finance": {
+        "title": "Financial Analyst & Reporting Associate",
+        "target_category": "FINANCE",
+        "relevant_test_resumes": 18,
+        "required_skills": [
+          "financial analysis",
+          "financial reporting",
+          "budgeting",
+          "forecasting",
+          "excel",
+          "accounting",
+          "reconciliation"
+        ],
+        "ranking_metrics": {
+          "Combined (0.6 Cosine + 0.4 Skill)": {
+            "precision_at_10": 0.3,
+            "recall_at_10": 0.1667,
+            "ndcg_at_10": 0.307
+          },
+          "TF-IDF Cosine Only": {
+            "precision_at_10": 0.4,
+            "recall_at_10": 0.2222,
+            "ndcg_at_10": 0.3922
+          },
+          "Skill Match Only": {
+            "precision_at_10": 0.3,
+            "recall_at_10": 0.1667,
+            "ndcg_at_10": 0.307
+          },
+          "Random Baseline": {
+            "precision_at_10": 0.0,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0
+          }
+        },
+        "top_10_ranked": [
+          {
+            "rank": 1,
+            "resume_id": 1885,
+            "true_category": "ACCOUNTANT",
+            "predicted_category": "ACCOUNTANT",
+            "fit_score": 0.5075,
+            "cosine_similarity": 0.1792,
+            "skill_match_pct": 100.0,
+            "matched_skills": "accounting, budgeting, excel, financial analysis, financial reporting, forecasting, reconciliation",
+            "missing_skills": ""
+          },
+          {
+            "rank": 2,
+            "resume_id": 1455,
+            "true_category": "FINANCE",
+            "predicted_category": "FINANCE",
+            "fit_score": 0.4971,
+            "cosine_similarity": 0.1618,
+            "skill_match_pct": 100.0,
+            "matched_skills": "accounting, budgeting, excel, financial analysis, financial reporting, forecasting, reconciliation",
+            "missing_skills": ""
+          },
+          {
+            "rank": 3,
+            "resume_id": 1882,
+            "true_category": "ACCOUNTANT",
+            "predicted_category": "FINANCE",
+            "fit_score": 0.4736,
+            "cosine_similarity": 0.1227,
+            "skill_match_pct": 100.0,
+            "matched_skills": "accounting, budgeting, excel, financial analysis, financial reporting, forecasting, reconciliation",
+            "missing_skills": ""
+          },
+          {
+            "rank": 4,
+            "resume_id": 1465,
+            "true_category": "FINANCE",
+            "predicted_category": "FINANCE",
+            "fit_score": 0.4513,
+            "cosine_similarity": 0.1807,
+            "skill_match_pct": 85.71,
+            "matched_skills": "accounting, budgeting, financial analysis, financial reporting, forecasting, reconciliation",
+            "missing_skills": "excel"
+          },
+          {
+            "rank": 5,
+            "resume_id": 1823,
+            "true_category": "ACCOUNTANT",
+            "predicted_category": "ACCOUNTANT",
+            "fit_score": 0.4312,
+            "cosine_similarity": 0.1472,
+            "skill_match_pct": 85.71,
+            "matched_skills": "accounting, budgeting, excel, financial analysis, financial reporting, reconciliation",
+            "missing_skills": "forecasting"
+          },
+          {
+            "rank": 6,
+            "resume_id": 1844,
+            "true_category": "ACCOUNTANT",
+            "predicted_category": "ACCOUNTANT",
+            "fit_score": 0.4018,
+            "cosine_similarity": 0.1934,
+            "skill_match_pct": 71.43,
+            "matched_skills": "accounting, financial analysis, financial reporting, forecasting, reconciliation",
+            "missing_skills": "budgeting, excel"
+          },
+          {
+            "rank": 7,
+            "resume_id": 1509,
+            "true_category": "FINANCE",
+            "predicted_category": "FINANCE",
+            "fit_score": 0.3896,
+            "cosine_similarity": 0.1731,
+            "skill_match_pct": 71.43,
+            "matched_skills": "accounting, budgeting, excel, financial reporting, forecasting",
+            "missing_skills": "financial analysis, reconciliation"
+          },
+          {
+            "rank": 8,
+            "resume_id": 2393,
+            "true_category": "AVIATION",
+            "predicted_category": "FINANCE",
+            "fit_score": 0.3836,
+            "cosine_similarity": 0.1632,
+            "skill_match_pct": 71.43,
+            "matched_skills": "accounting, excel, financial analysis, forecasting, reconciliation",
+            "missing_skills": "financial reporting, budgeting"
+          },
+          {
+            "rank": 9,
+            "resume_id": 1890,
+            "true_category": "ACCOUNTANT",
+            "predicted_category": "ACCOUNTANT",
+            "fit_score": 0.3773,
+            "cosine_similarity": 0.1527,
+            "skill_match_pct": 71.43,
+            "matched_skills": "accounting, budgeting, excel, financial analysis, forecasting",
+            "missing_skills": "financial reporting, reconciliation"
+          },
+          {
+            "rank": 10,
+            "resume_id": 1901,
+            "true_category": "ACCOUNTANT",
+            "predicted_category": "ACCOUNTANT",
+            "fit_score": 0.371,
+            "cosine_similarity": 0.1421,
+            "skill_match_pct": 71.43,
+            "matched_skills": "accounting, budgeting, excel, financial reporting, forecasting",
+            "missing_skills": "financial analysis, reconciliation"
+          }
+        ],
+        "bottom_10_ranked": [
+          {
+            "rank": 361,
+            "resume_id": 343,
+            "true_category": "TEACHER",
+            "predicted_category": "TEACHER",
+            "fit_score": 0.0043,
+            "cosine_similarity": 0.0072,
+            "skill_match_pct": 0.0,
+            "matched_skills": "",
+            "missing_skills": "financial analysis, financial reporting, budgeting, forecasting, excel, accounting, reconciliation"
+          },
+          {
+            "rank": 362,
+            "resume_id": 1784,
+            "true_category": "ENGINEERING",
+            "predicted_category": "ENGINEERING",
+            "fit_score": 0.0038,
+            "cosine_similarity": 0.0063,
+            "skill_match_pct": 0.0,
+            "matched_skills": "",
+            "missing_skills": "financial analysis, financial reporting, budgeting, forecasting, excel, accounting, reconciliation"
+          },
+          {
+            "rank": 363,
+            "resume_id": 440,
+            "true_category": "ADVOCATE",
+            "predicted_category": "ADVOCATE",
+            "fit_score": 0.0037,
+            "cosine_similarity": 0.0062,
+            "skill_match_pct": 0.0,
+            "matched_skills": "",
+            "missing_skills": "financial analysis, financial reporting, budgeting, forecasting, excel, accounting, reconciliation"
+          },
+          {
+            "rank": 364,
+            "resume_id": 915,
+            "true_category": "AGRICULTURE",
+            "predicted_category": "AGRICULTURE",
+            "fit_score": 0.003,
+            "cosine_similarity": 0.005,
+            "skill_match_pct": 0.0,
+            "matched_skills": "",
+            "missing_skills": "financial analysis, financial reporting, budgeting, forecasting, excel, accounting, reconciliation"
+          },
+          {
+            "rank": 365,
+            "resume_id": 2317,
+            "true_category": "ARTS",
+            "predicted_category": "ARTS",
+            "fit_score": 0.0027,
+            "cosine_similarity": 0.0045,
+            "skill_match_pct": 0.0,
+            "matched_skills": "",
+            "missing_skills": "financial analysis, financial reporting, budgeting, forecasting, excel, accounting, reconciliation"
+          },
+          {
+            "rank": 366,
+            "resume_id": 808,
+            "true_category": "FITNESS",
+            "predicted_category": "FITNESS",
+            "fit_score": 0.0026,
+            "cosine_similarity": 0.0044,
+            "skill_match_pct": 0.0,
+            "matched_skills": "",
+            "missing_skills": "financial analysis, financial reporting, budgeting, forecasting, excel, accounting, reconciliation"
+          },
+          {
+            "rank": 367,
+            "resume_id": 380,
+            "true_category": "TEACHER",
+            "predicted_category": "TEACHER",
+            "fit_score": 0.0025,
+            "cosine_similarity": 0.0042,
+            "skill_match_pct": 0.0,
+            "matched_skills": "",
+            "missing_skills": "financial analysis, financial reporting, budgeting, forecasting, excel, accounting, reconciliation"
+          },
+          {
+            "rank": 368,
+            "resume_id": 2434,
+            "true_category": "AVIATION",
+            "predicted_category": "AVIATION",
+            "fit_score": 0.002,
+            "cosine_similarity": 0.0034,
+            "skill_match_pct": 0.0,
+            "matched_skills": "",
+            "missing_skills": "financial analysis, financial reporting, budgeting, forecasting, excel, accounting, reconciliation"
+          },
+          {
+            "rank": 369,
+            "resume_id": 177,
+            "true_category": "DESIGNER",
+            "predicted_category": "DESIGNER",
+            "fit_score": 0.0018,
+            "cosine_similarity": 0.003,
+            "skill_match_pct": 0.0,
+            "matched_skills": "",
+            "missing_skills": "financial analysis, financial reporting, budgeting, forecasting, excel, accounting, reconciliation"
+          },
+          {
+            "rank": 370,
+            "resume_id": 2327,
+            "true_category": "ARTS",
+            "predicted_category": "ARTS",
+            "fit_score": 0.0015,
+            "cosine_similarity": 0.0025,
+            "skill_match_pct": 0.0,
+            "matched_skills": "",
+            "missing_skills": "financial analysis, financial reporting, budgeting, forecasting, excel, accounting, reconciliation"
+          }
+        ],
+        "skill_gaps_in_target_category": [
+          {
+            "skill": "financial analysis",
+            "missing_count": 16,
+            "missing_pct": 88.89
+          },
+          {
+            "skill": "financial reporting",
+            "missing_count": 11,
+            "missing_pct": 61.11
+          },
+          {
+            "skill": "reconciliation",
+            "missing_count": 11,
+            "missing_pct": 61.11
+          },
+          {
+            "skill": "budgeting",
+            "missing_count": 8,
+            "missing_pct": 44.44
+          },
+          {
+            "skill": "forecasting",
+            "missing_count": 8,
+            "missing_pct": 44.44
+          }
+        ],
+        "skill_gaps_across_all_test": [
+          {
+            "skill": "financial analysis",
+            "missing_count": 357,
+            "missing_pct": 96.49
+          },
+          {
+            "skill": "financial reporting",
+            "missing_count": 351,
+            "missing_pct": 94.86
+          },
+          {
+            "skill": "reconciliation",
+            "missing_count": 341,
+            "missing_pct": 92.16
+          },
+          {
+            "skill": "forecasting",
+            "missing_count": 335,
+            "missing_pct": 90.54
+          },
+          {
+            "skill": "budgeting",
+            "missing_count": 315,
+            "missing_pct": 85.14
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+Dataset Name: Kaggle Resume Dataset (Snehaan Bhawal, CC0)
+Mirror Used: Hugging Face Divyaamith/Kaggle-Resume
+Download URL: https://huggingface.co/datasets/Divyaamith/Kaggle-Resume/resolve/main/Resume.csv
+Local Raw File (ignored in git): data/raw/Resume.csv (56,273,235 bytes)
+Raw Shape: 2,484 rows x 4 columns (ID, Resume_str, Resume_html, Category)
+Cleaned Anonymized File: data/processed/resumes_clean.csv (2,461 rows x 3 columns: resume_id, cleaned_text, category)
+Reproducibility Command: python src/download_data.py
+
+Step 2 Signal Gate Result (TF-IDF 1-2 max_features=5000 + LogisticRegression, 70/15/15 stratified):
+- Test Accuracy: 0.6810
+- Test Macro-F1: 0.6156 (23 final classes; passed >= 0.40 gate)
+
+Privacy & Filtering Notes:
+- 1 row with empty Resume_str (ID 12632728, BUSINESS-DEVELOPMENT) and 1 category with <30 rows (BPO, 22 rows) were dropped, leaving 2,461 resumes across 23 categories.
+- Resume_html is dropped completely; emails (19 rows), phone numbers in any format (81 rows, replaced with [PHONE REDACTED]), URLs (98 rows), and recognizable street-address lines are stripped before saving data/processed/resumes_clean.csv. Checked 20 randomly sampled resume headings: 0 contained a personal name.
+- Honesty Note: These are public resume examples originally sourced from livecareer.com, not real job applicants; ranking results illustrate NLP methodology only and are not real hiring recommendations.

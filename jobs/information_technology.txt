@@ -1,0 +1,6 @@
+SAMPLE JD — written for this project, not a real job posting.
+Job Title: IT Systems & Software Specialist
+Target Category: INFORMATION-TECHNOLOGY
+Role Summary:
+We are seeking an IT Systems and Software Specialist to build, integrate, and maintain internal enterprise applications and server infrastructure. You will manage relational databases, administer Linux and Windows environments, troubleshoot network issues, and support backend software services.
+Required Skills: sql, java, python, linux, windows, networking, troubleshooting
